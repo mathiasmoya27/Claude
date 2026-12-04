@@ -8,6 +8,7 @@ estilo del profesor Carlos Andrés Guaita Ayala.
 | Ruta | Qué tiene |
 |---|---|
 | `INSTRUCCIONES.md` | **Las instrucciones que Claude debe seguir.** Empieza por aquí. |
+| `CLAUDE.md` | Lo lee la extensión de Claude Code en VS Code al abrir esta carpeta. |
 | `estilo/GUIA_ESTILO.md` | Guía detallada de la forma de escribir código del profesor. |
 | `ejemplos_profesor/` | Código real del profesor (S4, Semana62, Semana722, Semana86) y sus errores conocidos. |
 | `talleres/` | Consignas de los talleres y sus soluciones (RC1 – Fábrica). |
@@ -31,6 +32,14 @@ estilo del profesor Carlos Andrés Guaita Ayala.
 
 Cuando agregues un taller o una rúbrica nueva al repositorio, vuelve a sincronizar el
 conocimiento del proyecto en claude.ai para que Claude la vea.
+
+## Cómo usarla en Visual Studio Code (extensión Claude Code)
+
+1. Descarga el repositorio en tu PC: `git clone https://github.com/mathiasmoya27/Claude.git`.
+2. En VS Code: **Archivo → Abrir carpeta → Claude**.
+3. Abre el panel de Claude y pega el ejercicio. Claude lee `CLAUDE.md` automáticamente,
+   crea la solución en `talleres/<ejercicio>/solucion/`, la compila con `gcc` y la prueba.
+4. Para usar el menú tú mismo: en la terminal, entra a esa carpeta y ejecuta `.\main.exe`.
 
 ## Agregar un taller nuevo
 
