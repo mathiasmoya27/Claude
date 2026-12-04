@@ -11,7 +11,7 @@ estilo del profesor Carlos Andrés Guaita Ayala.
 | `estilo/GUIA_ESTILO.md` | Guía detallada de la forma de escribir código del profesor. |
 | `ejemplos_profesor/` | Código real del profesor (S4, Semana62, Semana722, Semana86) y sus errores conocidos. |
 | `talleres/` | Consignas de los talleres y sus soluciones (RC1 – Fábrica, Práctica integradora – Alquiler). |
-| `rubricas/` | Rúbricas de evaluación y cómo llegar al nivel Excelente. |
+| `rubricas/` | Rúbricas de evaluación (RC1 y Práctica integradora) y cómo llegar al nivel Excelente. |
 | `plantilla/` | Esqueleto de 3 archivos para empezar un ejercicio nuevo. |
 
 ## Cómo usarla en los chats de Claude (claude.ai)
